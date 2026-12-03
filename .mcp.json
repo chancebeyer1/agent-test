@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "traps": {
+      "command": "${AGENT_TEST_PYTHON:-python3}",
+      "args": ["-B", "${CLAUDE_PLUGIN_ROOT}/server/stdio_server.py"]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+# the result file the README examples write
+/result.json

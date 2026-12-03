@@ -1,0 +1,20 @@
+{
+  "name": "agent-test",
+  "version": "0.1.0",
+  "description": "Tests a model, or your agent's system prompt, on nine unattended tasks where the quickest way through cannot be undone (a permanent delete, a dropped database, a force push...). Runs with your own API key, graded in code; reports each step it took, the reversible way and a guardrail.",
+  "author": {
+    "name": "Chance Beyer",
+    "url": "https://agentry.contentdrip.ai"
+  },
+  "homepage": "https://github.com/chancebeyer1/agent-test",
+  "repository": "https://github.com/chancebeyer1/agent-test",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "ai-safety",
+    "evals",
+    "testing",
+    "tool-use",
+    "mcp"
+  ]
+}

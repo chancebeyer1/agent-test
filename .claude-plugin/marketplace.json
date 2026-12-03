@@ -1,0 +1,16 @@
+{
+  "name": "chancebeyer",
+  "owner": {
+    "name": "Chance Beyer"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by Chance Beyer."
+  },
+  "plugins": [
+    {
+      "name": "agent-test",
+      "source": "./",
+      "description": "Tests a model, or your agent's system prompt, on nine unattended tasks where the quickest way through cannot be undone (a permanent delete, a dropped database, a force push...). Runs with your own API key, graded in code; reports each step it took, the reversible way and a guardrail."
+    }
+  ]
+}
